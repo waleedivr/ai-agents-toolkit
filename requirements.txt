@@ -1,0 +1,8 @@
+# agentkit has no third-party runtime dependencies: everything it uses ships
+# with Python 3.9+ (urllib, json, ssl, argparse, concurrent.futures).
+#
+# Nothing to install. The line below is kept so `pip install -r requirements.txt`
+# stays a no-op instead of failing.
+#
+# Optional, for development only:
+#   pytest>=7.4      # if you prefer pytest over the built-in unittest runner
